@@ -23,7 +23,7 @@ a{color:#E7B657}a:hover{filter:brightness(1.08)}
 <svg aria-hidden="true" width="150" height="150" viewBox="0 0 150 150" fill="none" stroke="#E7B657" stroke-width="1.5" stroke-linecap="round" style="position: absolute; top: -20px; right: -24px; opacity: 0.45; transform: scaleX(-1)"><path d="M20 140 C 50 100, 80 70, 140 20"/><path d="M50 104 C 40 90, 42 76, 52 66 C 60 80, 60 94, 50 104 Z"/><path d="M76 78 C 66 64, 68 50, 78 40 C 86 54, 86 68, 76 78 Z"/><path d="M62 92 C 76 96, 90 92, 98 82 C 84 78, 70 82, 62 92 Z"/><path d="M90 64 C 104 68, 118 64, 126 54 C 112 50, 98 54, 90 64 Z"/></svg>
 
 <p style="margin: 26px 0 0; font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #E7B657">VOCÊ ESTÁ CONVIDADO</p>
-<p style="margin: 6px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 160px; line-height: 0.95; color: #E7B657">52</p>
+<p style="margin: 6px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 160px; line-height: 1.05; color: #E7B657">52</p>
 <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-size: 24px; color: #F7EFE3">anos de</p>
 <h1 style="margin: 6px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.1; color: #FFFFFF">Cláudia Cristiane Canuta</h1>
 <div aria-hidden="true" style="display: flex; align-items: center; gap: 10px; margin-top: 24px"><span style="width: 48px; height: 1px; background: #E7B657"></span><span style="width: 6px; height: 6px; background: #E7B657; transform: rotate(45deg)"></span><span style="width: 48px; height: 1px; background: #E7B657"></span></div>
@@ -35,6 +35,21 @@ a{color:#E7B657}a:hover{filter:brightness(1.08)}
 <div style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E7B657" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span style="font-size: 15px">Chácara em Azurita · Mateus Leme/MG</span></div>
 </div>
 
+<form id="rsvp" style="margin-top: 28px; width: 100%; box-sizing: border-box; padding: 22px 18px; border-radius: 16px; background: #F7EFE3; color: #1F3D2F; display: flex; flex-direction: column; gap: 14px; text-align: left">
+<h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 26px; text-align: center">Confirme sua presença</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.45; color: #3B4A40; text-align: center; text-wrap: balance">Para que possamos fazer um almoço bem gostoso, gostaríamos que você confirmasse sua presença.</p>
+<label for="nome" style="font-size: 14px; font-weight: 600">Seu nome</label>
+<input id="nome" name="nome" required autocomplete="name" placeholder="Ex.: Maria Silva" style="margin-top: -8px; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #B9AE98; background: #FFFFFF; font: inherit; font-size: 16px; color: #1F3D2F">
+<label for="pessoas" style="font-size: 14px; font-weight: 600">Quantas pessoas vão (contando com você)?</label>
+<div style="margin-top: -8px; display: flex; align-items: center; gap: 10px">
+<button type="button" id="menos" aria-label="Diminuir" style="width: 48px; height: 48px; border-radius: 12px; border: 1.5px solid #B9AE98; background: #FFFFFF; font-size: 22px; color: #1F3D2F; cursor: pointer">−</button>
+<input id="pessoas" name="pessoas" type="number" inputmode="numeric" min="1" max="30" value="1" required style="flex: 1; min-height: 48px; text-align: center; border-radius: 12px; border: 1.5px solid #B9AE98; background: #FFFFFF; font: inherit; font-size: 18px; font-weight: 600; color: #1F3D2F">
+<button type="button" id="mais" aria-label="Aumentar" style="width: 48px; height: 48px; border-radius: 12px; border: 1.5px solid #B9AE98; background: #FFFFFF; font-size: 22px; color: #1F3D2F; cursor: pointer">+</button>
+</div>
+<button type="submit" style="margin-top: 4px; min-height: 52px; border: 0; border-radius: 999px; background: #1F3D2F; color: #F7EFE3; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Confirmar presença</button>
+<p style="margin: -4px 0 0; font-size: 12px; color: #5A5A4A; text-align: center">Ao confirmar, abriremos o WhatsApp com a mensagem pronta. É só enviar.</p>
+</form>
+
 <div style="margin-top: 28px; width: 100%; display: flex; gap: 10px">
 <a href="https://maps.app.goo.gl/q9akuZNSxvSCYKKb9" target="_blank" rel="noopener" style="flex: 1; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 999px; background: #E7B657; color: #1F3D2F; font-weight: 600; font-size: 14px; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F3D2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>Como chegar</a>
 <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Anivers%C3%A1rio%2052%20anos%20-%20Cl%C3%A1udia&amp;dates=20261227T130000%2F20261227T190000&amp;ctz=America%2FSao_Paulo&amp;location=Ch%C3%A1cara%20em%20Azurita%2C%20Mateus%20Leme%20-%20MG&amp;details=Comemora%C3%A7%C3%A3o%20dos%2052%20anos%20da%20Cl%C3%A1udia%20Cristiane%20Canuta.%20Localiza%C3%A7%C3%A3o%3A%20https%3A%2F%2Fmaps.app.goo.gl%2Fq9akuZNSxvSCYKKb9" target="_blank" rel="noopener" style="flex: 1; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 999px; border: 1.5px solid #E7B657; color: #E7B657; font-weight: 600; font-size: 14px; text-decoration: none; box-sizing: border-box"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7B657" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M12 11v6M9 14h6"/></svg>Salvar na agenda</a>
@@ -42,5 +57,20 @@ a{color:#E7B657}a:hover{filter:brightness(1.08)}
 
 <p style="margin: auto 0 0; padding-top: 18px; font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-size: 17px; color: #E9E1D3">Sua presença é o nosso melhor presente.</p>
 </div>
+<script>
+(function(){
+  var WHATS='351934431246';
+  var p=document.getElementById('pessoas');
+  document.getElementById('menos').onclick=function(){p.value=Math.max(1,(+p.value||1)-1)};
+  document.getElementById('mais').onclick=function(){p.value=Math.min(30,(+p.value||1)+1)};
+  document.getElementById('rsvp').addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=document.getElementById('nome').value.trim();
+    var n=Math.max(1,parseInt(p.value,10)||1);
+    var msg='Olá! Confirmo presença no aniversário de 52 anos da Cláudia (27/12, 13h).\n\nNome: '+nome+'\nPessoas: '+n+(n>1?' (contando comigo)':'');
+    window.location.href='https://wa.me/'+WHATS+'?text='+encodeURIComponent(msg);
+  });
+})();
+</script>
 </body>
 </html>
